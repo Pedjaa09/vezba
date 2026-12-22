@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predrag Zeradjanin</title>
+</head>
+<body>
+    
+    <h1>KVIZ</h1>
+
+    <form id="kvizForma" onsubmit="validirajFormu(event)">
+        <div class="form-group">
+            <label for="imePrezime">Ime i prezime:</label>
+            <input type="text" id="imePrezime" name="imePrezime" placeholder="Predrag Zeradjanin">*
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" placeholder="pedja@gmail.com">
+        </div>
+
+        <div class="form-group">
+            <label for="telefon">Telefon :</label>
+            <input type="text" id="telefon" name="telefon" placeholder="123-456-7890">
+        </div>
+
+        <div class="form-group options">
+            <label>1. Koje boje se nalaze na zastavi Srbije? </label>*
+            <label><input type="checkbox" name="boje" value="Žuta"> Žuta</label>
+            <label><input type="checkbox" name="boje" value="Crvena"> Crvena</label>
+            <label><input type="checkbox" name="boje" value="Plava"> Plava</label>
+            <label><input type="checkbox" name="boje" value="Crna"> Crna</label>
+            <label><input type="checkbox" name="boje" value="Bela"> Bela</label>
+            <label><input type="checkbox" name="boje" value="Zelena"> Zelena</label>
+        </div>
+
+        <div class="form-group options">
+            <label>2. Kako se zove himna Srbije? </label>*
+            <label><input type="radio" name="himna" value="Hej Sloveni"> Hej Sloveni</label>
+            <label><input type="radio" name="himna" value="Bože pravde"> Bože pravde</label>
+            <label><input type="radio" name="himna" value="Oj Srbijo mila mati"> Oj Srbijo mila mati</label>
+        </div>
+
+        <button type="submit">Pošalji odgovore</button>
+    </form>
+
+    <div id="rezultat"></div>
+    <script src="script.js"></script>
+</body>
+</html>
