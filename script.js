@@ -46,6 +46,5 @@ function validirajFormu(event) {
 
             const rezultatDiv = document.getElementById("rezultat");
             rezultatDiv.style.display = "block";
-            rezultatDiv.innerHTML = `Učesnik <strong>${imePrezime}</strong> je odgovorio na prvo pitanje: <strong>${odgovoriPrvo.join(", ")}</strong>, na drugo pitanje: <strong>${izabranaHimna.value}</strong>.`;
         
         }
