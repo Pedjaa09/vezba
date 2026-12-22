@@ -46,5 +46,5 @@ function validirajFormu(event) {
 
             const rezultatDiv = document.getElementById("rezultat");
             rezultatDiv.style.display = "block";
-        
+        //pedja najjaci
         }
